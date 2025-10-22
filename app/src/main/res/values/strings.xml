@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">notas</string>
+    <string name="seleccionar_tipo_contenido">Seleccionar Tipo de Contenido</string>
+    <string name="tipo_contenido">Tipo de Contenido</string>
+    <string name="nota">Nota</string>
+    <string name="tarea">Tarea</string>
+    <string name="aceptar">Aceptar</string>
+</resources>
